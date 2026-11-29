@@ -160,3 +160,6 @@ media.net, 8CUH46N56, RESELLER
 media.net, 8CU5L226O, RESELLER
 media.net, 8CAXEGFDP, RESELLER
 media.net, 8CU675N41, RESELLER
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
+start.io, 131192070, RESELLER
